@@ -1,3 +1,5 @@
+# This page is out of date.
+
 ##Introduction
 
 When a customer updates Qlik Sense, the services.conf file used by the Qlik Sense Service Dispatcher is overwritten,  This overwrite breaks EA PowerTools running through the service dispatcher.  To overcome this hurdle, we have developed a PowerShell script you can run to update the services.conf after performing an upgrade.  The script will add the powertool configuration information to the services.conf file and restart the service dispatcher.  Follow the instructions below to run the script.
