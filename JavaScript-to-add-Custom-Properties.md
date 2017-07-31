@@ -1,11 +1,6 @@
     var qrsInteract = require('qrs-interact');
 
-    var config = {
-        hostname: "192.168.228.129",
-        localCertPath: '/Users/eps/Desktop/certs'
-    }
-
-    var qrsInteractInstance = new qrsInteract(config);
+    var qrsInteractInstance = new qrsInteract("localhost");
 
     var AppLevelMgmt = {
         "name": "AppLevelMgmt",
